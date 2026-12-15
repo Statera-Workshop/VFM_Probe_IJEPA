@@ -1,0 +1,16 @@
+{
+ "name": "probe_ijepa",
+ "group": "VFM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "pretrained features beat random init",
+ "metric": "probe top1",
+ "value": 0.8863,
+ "chance": 0.5693,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.057,
+ "gpu": "1",
+ "date": "2026-12-14 15:44",
+ "notes": "hf:facebook/ijepa_vith14_1k; frozen features, mean-pooled; 10000 train crops"
+}
